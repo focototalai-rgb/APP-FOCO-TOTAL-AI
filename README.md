@@ -1,6 +1,6 @@
 Foco Total AI
 
-Descrição curta
+
 Aplicação web focada em produtividade e gestão de foco, com design mobile-first e interface minimalista.
 
 Principais funcionalidades
