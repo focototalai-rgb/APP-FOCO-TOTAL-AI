@@ -1,0 +1,44 @@
+import { useEffect, useState } from 'react'
+
+export default function RescueMode({ onClose }) {
+  const steps = ['Inspire', 'Segure', 'Expire']
+  const times = [4, 7, 8]
+
+  const [step, setStep] = useState(0)
+  const [time, setTime] = useState(times[0])
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setTime(t => {
+        if (t === 1) {
+          const next = (step + 1) % 3
+          setStep(next)
+          return times[next]
+        }
+        return t - 1
+      })
+    }, 1000)
+
+    return () => clearInterval(interval)
+  }, [step])
+
+  return (
+    <div style={{
+      position: 'fixed',
+      inset: 0,
+      background: '#020617',
+      color: '#fff',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      justifyContent: 'center'
+    }}>
+      <button onClick={onClose} style={{ position: 'absolute', top: 20, right: 20 }}>
+        X
+      </button>
+
+      <h2>{steps[step]}</h2>
+      <div style={{ fontSize: 96 }}>{time}</div>
+    </div>
+  )
+}
