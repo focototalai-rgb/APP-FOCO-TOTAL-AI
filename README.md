@@ -1,20 +1,27 @@
-# Foco Total
+Foco Total AI
 
-Aplicação de foco e produtividade com modo de resgate para momentos de sobrecarga.
+Descrição curta
+Aplicação web focada em produtividade e gestão de foco, com design mobile-first e interface minimalista.
 
-## Funcionalidades
-- Gerenciador de tarefas
-- Modo Resgate
-- Estrutura de planos Premium
-- UI focada em clareza e usabilidade
+Principais funcionalidades
 
-## Tecnologias
-- React
-- Tailwind CSS
-- Vite (ou Next.js)
+Modo Foco para redução de distrações
 
-## Objetivo
-Projeto desenvolvido para portfólio, demonstrando:
-- Organização de UI
-- Componentização
-- Pensamento de produto
+Modo Resgate para momentos de sobrecarga
+
+Gerenciamento simples de tarefas
+
+Interface limpa e objetiva
+
+Pensado para uso rápido no dia a dia
+
+Tecnologias
+
+React
+
+Vite
+
+Tailwind CSS
+
+Objetivo do projeto
+Projeto desenvolvido para demonstrar habilidades em frontend moderno, organização de código e entrega de produto funcional.
